@@ -146,7 +146,7 @@ std::string formatAPIError(const std::string& provider,
           return "Invalid model '" + model_name +
                  "'. Please check your configuration and use a valid model "
                  "name. "
-                 "Common models: 'claude-sonnet-4-5-20250929' (Anthropic), "
+                 "Common models: 'claude-sonnet-4-6' (Anthropic), "
                  "'gpt-4o' (OpenAI).";
         }
         return "Model not found. Please check your model configuration and "

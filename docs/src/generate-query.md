@@ -58,7 +58,7 @@ default_model = "gpt-4o"
 
 [anthropic]
 api_key = "sk-ant-your-anthropic-key"
-default_model = "claude-sonnet-4-5-20250929"
+default_model = "claude-sonnet-4-6"
 ```
 
 ## See Also

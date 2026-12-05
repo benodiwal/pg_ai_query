@@ -167,7 +167,7 @@ default_model = "gpt-4o"
 
 [anthropic]
 api_key = "your-anthropic-api-key"
-default_model = "claude-sonnet-4-5-20250929"
+default_model = "claude-sonnet-4-6"
 ```
 
 ### Provider Selection
