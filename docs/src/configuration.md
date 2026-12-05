@@ -82,8 +82,8 @@ default_model = "gpt-4o"
 # Your Anthropic API key (if using Claude)
 api_key = "sk-ant-your-anthropic-api-key-here"
 
-# Default model to use (options: claude-sonnet-4-5-20250929)
-default_model = "claude-sonnet-4-5-20250929"
+# Default model to use (options: claude-sonnet-4-6)
+default_model = "claude-sonnet-4-6"
 
 # Custom API endpoint (optional) - for Anthropic-compatible APIs
 # api_endpoint = "https://api.anthropic.com"
@@ -153,12 +153,12 @@ Anthropic (Claude) provider configuration.
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | `api_key` | string | "" | Your Anthropic API key from console.anthropic.com |
-| `default_model` | string | "claude-sonnet-4-5-20250929" | Default Claude model to use |
+| `default_model` | string | "claude-sonnet-4-6" | Default Claude model to use |
 | `api_endpoint` | string | "https://api.anthropic.com" | Custom API endpoint for Anthropic-compatible APIs |
 
 **Available Anthropic Models:**
 You can use any valid Anthropic model name. Common options include:
-- `claude-sonnet-4-5-20250929` - Latest Claude 3.5 Sonnet model
+- `claude-sonnet-4-6` - Claude Sonnet 4.6
 - `claude-3-opus-20240229` - Most powerful Claude 3 model
 - `claude-3-sonnet-20240229` - Balanced Claude 3 model
 - `claude-3-haiku-20240307` - Fastest and most compact model

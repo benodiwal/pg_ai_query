@@ -31,7 +31,7 @@ constexpr const char* SECTION_GEMINI = "gemini";
 
 // Default model names
 constexpr const char* DEFAULT_OPENAI_MODEL = "gpt-4o";
-constexpr const char* DEFAULT_ANTHROPIC_MODEL = "claude-sonnet-4-5-20250929";
+constexpr const char* DEFAULT_ANTHROPIC_MODEL = "claude-sonnet-4-6";
 
 // Default token limits
 constexpr int DEFAULT_OPENAI_MAX_TOKENS = 16384;
